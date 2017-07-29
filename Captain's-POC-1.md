@@ -7,7 +7,7 @@ In a simulation environment, all communication with Drone and some of the proper
 
 * Able to calculate estimated times to fly between two sets of coordinates (taking flight, take-off, and landing times into consideration)
 
-### Properties
+## Properties
 
 The Captain keeps track of the following parameters:
 
@@ -27,7 +27,7 @@ The Captain keeps track of the following parameters:
 	4. Nickname (**optional**)
 	5. Photo (**optional**)
 
-### Interacts with Web UI for Drone Owners
+## Interacts with Web UI for Drone Owners
 
 1. Responds to requests from web UI for information:
 	1. Current state
@@ -35,7 +35,7 @@ The Captain keeps track of the following parameters:
 	3. Wallet details
 2. Responds to request from web UI to register/unregister itself with Mission Control (register == mark itself available for missions)
 
-### Interacts with Mission Control
+## Interacts with Mission Control
 
 1. Able to register/unregister itself with Mission Control
 2. Responds to requests from Mission Control for information (only if registered):
@@ -47,7 +47,7 @@ The Captain keeps track of the following parameters:
 5. Decides whether to respond to mission requests with a bid. A bid response contains: mission ID, estimated time to pickup, estimated delivery time, and price.
 6. Receives mission confirmation from Mission Control (if won bidding). Includes: mission ID, pickup coordinates, delivery coordinates, and DAV UID of client. In response will start executing a mission.
 
-### Executes Missions
+## Executes Missions
 
 1. From now until the end of the mission:
 	1. Ask drone to record a photo every 10 seconds. Sends that photo back to Mission Control.
@@ -62,11 +62,11 @@ The Captain keeps track of the following parameters:
 > During any take-off and landing, take a video. While on the ground take photos at increased frequency.
 
 
-### Interacts with Drone
+## Interacts with Drone
 
 TBD. Meanwhile, Captain will interact with Drone Mock.
 
-### Simulation Environment
+## Simulation Environment
 
 When launched in a simulation environment The Captain accepts a number of parameters (maybe as environment variables?):
 
@@ -80,12 +80,12 @@ When launched in a simulation environment The Captain accepts a number of parame
 * Starting battery status (**optional**. Defaults to random value between 100%-85%)
 * Drone details (**optional**. Defaults to random details created using set of rules to be defined later)
 
-#### Drone Mock
+### Drone Mock
 
 The Captain in a simulation environment does not communicate with a real drone's API but with a mock object.
 
 Mock keeps track of things like battery usage (and changes it over time), coordinates, movement over time according to the mission and its own speed, and any other interface provided by real drones to the drone logic.
 
-### Notes
+## Notes
 
 * Any numbers given above should be configurable (e.g. the chance for a drone to be in the air when launched in simulation mode)
