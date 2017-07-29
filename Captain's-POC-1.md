@@ -19,6 +19,7 @@ The Captain keeps track of the following parameters:
 	5. If in movement, origin coordinates and target coordinates (tracks movements within missions and without)
 	6. Mission status: available for missions, unavailable for missions, heading to pickup, landing at pickup, awaiting loading at pickup, taking off, flying to drop-off, landing at drop-off, awaiting unloading at drop-off, taking off from drop-off
 2. Current mission details (mission ID, DAV UID of client, origin coordinates, target coordinates)
+3. History of missions.
 3. Wallets
 4. Drone details
 	1. Model
