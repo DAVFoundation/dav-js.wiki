@@ -1,6 +1,6 @@
 # Requests
 
-## To Mission Control
+## Captain to Mission Control
 
 The captain can call Mission Control to register/deregister itself, negotiate missions, report status, and more.
 
@@ -18,10 +18,10 @@ The captain can call Mission Control to register/deregister itself, negotiate mi
 * Report Current state
 * Send photo
 * Send video
-* Receive report of pickup completed (user placed package in vehicle)
-* Receive report of drop-off completed (user took package from vehicle)
+* Report pickup completed (user placed package in vehicle)
+* Report drop-off completed (user took package from vehicle)
 
-## From Mission Control
+## Mission Control to Captain
 
 The captain responds to requests from Mission Control for mission negotiation, status reports, and more.
 
@@ -32,15 +32,15 @@ The captain responds to requests from Mission Control for mission negotiation, s
 
 ### Status Reports
 
-* Request current state
-* Request current mission
-* Request drone details
-* Request photo
-* Request video
+* Receive request for current state
+* Receive request for current mission
+* Receive request for drone details
+* Receive request for photo
+* Receive request for video
 
-## From Web UI
+## Web UI to Mission Control
 
-The captain responds to requests from the Web UI for status reports, 
+The captain responds to requests from the Web UI for status reports, wallet details, and more.
 
 ### Status reports
 
@@ -57,7 +57,7 @@ The captain responds to requests from the Web UI for status reports,
 * Receive requests to Register with Mission Control
 * Receive requests to Deregister with Mission Control
 
-## To Vehicle
+## Captain to Vehicle
 
 ### Status
 
@@ -69,19 +69,18 @@ The captain responds to requests from the Web UI for status reports,
 * Request taking a video
 * Command to move to coordinates
 
-## From Vehicle
+## Vehicle to Captain
 
 ### Status
 
-* Receive current state
-* Receive Photo
-* Receive Video
-* Receive report that a move command was completed
+* Send Photo
+* Send Video
+* Report that a move command was completed
 
 # Authentication
 
 When a captain registers itself, it receives back a new key from mission control that needs to be included in all other calls to/from mission control.
 
-This key is unique per captain and registration.
+This key is unique per Captain and registration.
 
-The only request to or from Mission Control that does not require this key is the register call.
+The only request between Captain and Mission Control that does not require this key is the register call.
