@@ -1,4 +1,6 @@
-# To Mission Control
+# Requests
+
+## To Mission Control
 
 The captain can call Mission Control to register/deregister itself, negotiate missions, report status, and more.
 
@@ -19,7 +21,7 @@ The captain can call Mission Control to register/deregister itself, negotiate mi
 * Report ready to pickup (landed at pickup)
 * Report ready to drop-off (landed at drop-off)
 
-# From Mission Control
+## From Mission Control
 
 The captain responds to requests from Mission Control for mission negotiation, status reports, and more.
 
@@ -38,7 +40,7 @@ The captain responds to requests from Mission Control for mission negotiation, s
 * Receive report of pickup completed (user placed package in vehicle)
 * Receive report of drop-off completed (user took package from vehicle)
 
-# From Web UI
+## From Web UI
 
 The captain responds to requests from the Web UI for status reports, 
 
@@ -57,7 +59,7 @@ The captain responds to requests from the Web UI for status reports,
 * Receive requests to Register with Mission Control
 * Receive requests to Deregister with Mission Control
 
-# To Vehicle
+## To Vehicle
 
 ### Status
 
@@ -69,7 +71,7 @@ The captain responds to requests from the Web UI for status reports,
 * Request taking a video
 * Command to move to coordinates
 
-# From Vehicle
+## From Vehicle
 
 ### Status
 
@@ -77,3 +79,11 @@ The captain responds to requests from the Web UI for status reports,
 * Receive Photo
 * Receive Video
 * Receive report that a move command was completed
+
+# Authentication
+
+When a captain registers itself, it receives back a new key from mission control that needs to be included in all other calls to/from mission control.
+
+This key is unique per captain and registration.
+
+The only request to or from Mission Control that does not require this key is the register call.
