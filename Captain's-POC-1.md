@@ -34,11 +34,11 @@ The Captain keeps track of the following parameters:
 	1. Current state
 	2. Current mission details
 	3. Wallet details
-2. Responds to request from web UI to register/unregister itself with Mission Control (register == mark itself available for missions)
+2. Responds to request from web UI to register/deregister itself with Mission Control (register == mark itself available for missions)
 
 ## Interacts with Mission Control
 
-1. Able to register/unregister itself with Mission Control
+1. Able to register/deregister itself with Mission Control
 2. Responds to requests from Mission Control for information (only if registered):
 	1. Current mission details (origin coordinates, target coordinates)
 	2. Current state
