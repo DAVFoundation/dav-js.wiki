@@ -18,8 +18,8 @@ The captain can call Mission Control to register/deregister itself, negotiate mi
 * Report Current state
 * Send photo
 * Send video
-* Report ready to pickup (landed at pickup)
-* Report ready to drop-off (landed at drop-off)
+* Receive report of pickup completed (user placed package in vehicle)
+* Receive report of drop-off completed (user took package from vehicle)
 
 ## From Mission Control
 
@@ -37,8 +37,6 @@ The captain responds to requests from Mission Control for mission negotiation, s
 * Request drone details
 * Request photo
 * Request video
-* Receive report of pickup completed (user placed package in vehicle)
-* Receive report of drop-off completed (user took package from vehicle)
 
 ## From Web UI
 
