@@ -32,11 +32,11 @@ The captain responds to requests from Mission Control for mission negotiation, s
 
 ### Status Reports
 
-* Receive request for current state
-* Receive request for current mission
-* Receive request for drone details
-* Receive request for photo
-* Receive request for video
+* Request current state
+* Request current mission
+* Request drone details
+* Request photo
+* Request video
 * Receive report of pickup completed (user placed package in vehicle)
 * Receive report of drop-off completed (user took package from vehicle)
 
