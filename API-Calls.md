@@ -4,7 +4,7 @@
 
 The captain can call Mission Control to register/deregister itself, negotiate missions, report status, and more.
 
-### Authentication
+### Registration
 
 * Register vehicle
 * Deregister vehicle
