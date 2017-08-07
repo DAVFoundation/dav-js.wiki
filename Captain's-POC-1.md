@@ -12,37 +12,37 @@ In a simulation environment, all communication with Drone and some of the proper
 The Captain keeps track of the following parameters:
 
 1. Current state:
-  1. Coordinates
-  2. Heading
-  3. Height
-  4. Battery level
-  5. If in movement, origin coordinates and target coordinates (tracks movements within missions and without)
-  6. Mission status: available for missions, unavailable for missions, heading to pickup, landing at pickup, awaiting loading at pickup, taking off, flying to drop-off, landing at drop-off, awaiting unloading at drop-off, taking off from drop-off
-2. Current mission details (mission ID, DAV UID of client, origin coordinates, target coordinates)
-3. History of missions.
-3. Wallets
-4. Drone details
-  1. Model
-  2. Range
-  3. ID
-  4. Nickname (**optional**)
-  5. Photo (**optional**)
+    * Coordinates
+    * Heading
+    * Height
+    * Battery level
+    * If in movement, origin coordinates and target coordinates (tracks movements within missions and without)
+    * Mission status: available for missions, unavailable for missions, heading to pickup, landing at pickup, awaiting loading at pickup, taking off, flying to drop-off, landing at drop-off, awaiting unloading at drop-off, taking off from drop-off
+2. Drone details
+    * Model
+    * Range
+    * ID
+    * Nickname (**optional**)
+    * Photo (**optional**)
+3. Current mission details (mission ID, DAV UID of client, origin coordinates, target coordinates)
+4. History of missions.
+5. Wallets
 
 ## Interacts with Web UI for Drone Owners
 
 1. Responds to requests from web UI for information:
-  1. Current state
-  2. Current mission details
-  3. Wallet details
+    * Current state
+    * Current mission details
+    * Wallet details
 2. Responds to request from web UI to register/deregister itself with Mission Control (register == mark itself available for missions)
 
 ## Interacts with Mission Control
 
 1. Able to register/deregister itself with Mission Control
 2. Responds to requests from Mission Control for information (only if registered):
-  1. Current mission details (origin coordinates, target coordinates)
-  2. Current state
-  3. Drone details
+    * Current mission details (origin coordinates, target coordinates)
+    * Current state
+    * Drone details
 3. Reports current state to Mission control every 60 seconds, or every 1 second if in the middle of a mission.
 4. Receives mission requests from Mission Control. A request includes: mission ID, pickup coords, delivery coordinates, and DAV UID of client.
 5. Decides whether to respond to mission requests with a bid. A bid response contains: mission ID, estimated time to pickup, estimated delivery time, and price.
@@ -51,8 +51,8 @@ The Captain keeps track of the following parameters:
 ## Executes Missions
 
 1. From now until the end of the mission:
-  1. Ask drone to record a photo every 10 seconds. Sends that photo back to Mission Control.
-  2. Report current details to mission control every 1 second.
+    * Ask drone to record a photo every 10 seconds. Sends that photo back to Mission Control.
+    * Report current details to mission control every 1 second.
 2. Instructs drone to fly to pick up location and land.
 3. Once landed report status to mission control.
 4. Receive confirmation that loading is complete from mission control.
