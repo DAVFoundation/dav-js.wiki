@@ -73,9 +73,8 @@ When launched in a simulation environment The Captain accepts a number of parame
 
 * Starting position defined as one of the following (**required**):
 	* Starting coordinates
-	* A geofence within which coordinates will be chosen in random
+	* Starting coordinates + area dimensions. Coordinates will be chosen in random in a square area around starting coordinates (e.g. if dimensions are 1000m a location will be chosen between 500m west and north of coordinates and 500m east and south of coordinates).
 * Starting height (**optional**)
-
   If not given there's an 80% chance it will be at ground level (see: [Google Maps Elevation API
 ](https://developers.google.com/maps/documentation/elevation/start) for figuring out how high that is). If it isn't, it will be at a random height between 50-150 meters above ground level, and random coordinates between 100m and 500m away are chosen as the target coordinates of its current mission (this will ensure that when launching the simulation, not all drones are just sitting idle on the ground)
 * Starting battery status (**optional**. Defaults to random value between 100%-85%)
