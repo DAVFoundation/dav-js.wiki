@@ -103,6 +103,21 @@ The Captain in a simulation environment does not communicate with a real drone's
 
 Mock drone keeps track of things like battery usage (changes it over time according to its battery usage setting), coordinates, movement over time according to the mission and its speed.
 
+#### Drone API
+
+##### To Drone:
+* Command: Move to coordinates
+* Request current state
+* Request drone details (see random drone generator for fields)
+* Request photo
+* Can you takeoff?
+* Set current state and details (mock only)
+
+##### From Drone:
+* Report move complete
+* Send photo
+* Report ready for takeoff
+
 ## Notes
 
 * Any numbers given above should be configurable (e.g. the chance for a drone to be in the air when launched in simulation mode)
