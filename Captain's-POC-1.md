@@ -10,8 +10,9 @@ In a simulation environment, all communication with vehicle and some of the prop
 ## Lifecycle
 
 When captain launches, starts boot sequence:
-    * Simulation environment: Get or randomize current state. Get vehicle details from random vehicle generator. Initialize mock vehicle object with state and details.
-    * Get vehicle state and details and save them in captain's memory.
+
+  * Simulation environment: Get or randomize current state. Get vehicle details from random vehicle generator. Initialize mock vehicle object with state and details.
+  * Get vehicle state and details and save them in captain's memory.
 
 In simulation environment, boot sequence is immediately followed by registering the vehicle with Mission Control.
 
