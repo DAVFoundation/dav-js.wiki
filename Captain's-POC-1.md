@@ -25,7 +25,7 @@ The Captain keeps track of the following parameters:
     * Heading
     * Height
     * Battery level
-    * If in movement, origin coordinates and target coordinates (tracks movements within missions and without)
+    * Waypoints (an ordered list of coordinates indicating movement within or without mission)
     * Mission status: available for missions, unavailable for missions, heading to pickup, landing at pickup, awaiting loading at pickup, taking off, flying to drop-off, landing at drop-off, awaiting unloading at drop-off, taking off from drop-off
 2. Vehicle details
     * Model
